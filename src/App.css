@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: 'Proxima Nova', -apple-system, Roboto, sans-serif;
+  background-color: #ededed;
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex-grow: 1;
+  margin-left: 240px; /* Deja espacio para el menú lateral fijo */
+  padding: 40px;
+  box-sizing: border-box;
+}
